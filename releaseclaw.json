@@ -1,0 +1,18 @@
+{
+    // Drop this into your openclaw.json under the "skills" key.
+    // See: https://docs.openclaw.ai/tools/skills-config
+    "skills": {
+        "load": {
+            "extraDirs": [
+                "/path/to/skills"
+            ],
+            "watch": true,
+            "watchDebounceMs": 250
+        },
+        "entries": {
+            "releaseclaw": {
+                "enabled": true
+            }
+        }
+    }
+}

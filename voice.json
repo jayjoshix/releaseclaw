@@ -1,0 +1,12 @@
+{
+  "tone": "professional",
+  "emoji": false,
+  "detail": "compact",
+  "section_order": [
+    "Summary",
+    "Changes",
+    "Rationale",
+    "Risks",
+    "Testing"
+  ]
+}
